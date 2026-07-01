@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+# Runtime-generated data (created automatically on first run)
+data/users.json
+data/favorites.json
+data/mealplans.json
+
+.DS_Store
+*.log

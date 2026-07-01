@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thyme Table — Recipe & Meal Planner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark">🌿</span>
+      <span class="brand-name">Thyme Table</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-view="search">Search</button>
+      <button class="tab" data-view="planner">Meal Plan</button>
+      <button class="tab" data-view="favorites">Favorites</button>
+      <button class="tab" data-view="shopping">Shopping List</button>
+    </nav>
+    <div class="auth-area" id="authArea">
+      <button class="btn btn-ghost" id="loginBtn">Log in</button>
+      <button class="btn btn-primary" id="registerBtn">Sign up</button>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+
+  <!-- SEARCH VIEW -->
+  <section class="view active" id="view-search">
+    <div class="view-header">
+      <h1>Find something to cook</h1>
+      <p class="subtle">Search by dish, cuisine, or ingredient. <span id="sourceBadge" class="badge" hidden></span></p>
+    </div>
+    <form class="search-row" id="searchForm">
+      <input type="text" id="searchInput" placeholder="e.g. chicken, pasta, curry..." autocomplete="off">
+      <button type="submit" class="btn btn-primary">Search</button>
+      <button type="button" class="btn btn-ghost" id="surpriseBtn">Surprise me</button>
+    </form>
+    <div class="recipe-grid" id="searchResults"></div>
+  </section>
+
+  <!-- PLANNER VIEW -->
+  <section class="view" id="view-planner">
+    <div class="view-header">
+      <h1>Your week</h1>
+      <p class="subtle">Assign a recipe to any slot. Click a filled slot to remove it.</p>
+    </div>
+    <div class="planner-grid" id="plannerGrid"></div>
+  </section>
+
+  <!-- FAVORITES VIEW -->
+  <section class="view" id="view-favorites">
+    <div class="view-header">
+      <h1>Saved recipes</h1>
+      <p class="subtle">Everything you've favorited, in one place.</p>
+    </div>
+    <div class="recipe-grid" id="favoritesResults"></div>
+  </section>
+
+  <!-- SHOPPING LIST VIEW -->
+  <section class="view" id="view-shopping">
+    <div class="view-header">
+      <h1>Shopping list</h1>
+      <p class="subtle">Auto-generated from everything in your weekly plan.</p>
+    </div>
+    <button class="btn btn-ghost" id="refreshShoppingBtn">Refresh list</button>
+    <ul class="shopping-list" id="shoppingList"></ul>
+  </section>
+
+</main>
+
+<!-- RECIPE DETAIL MODAL -->
+<div class="modal-backdrop" id="recipeModalBackdrop" hidden>
+  <div class="modal recipe-modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="closeRecipeModal" aria-label="Close">&times;</button>
+    <div id="recipeModalContent"></div>
+  </div>
+</div>
+
+<!-- ADD TO PLAN MODAL -->
+<div class="modal-backdrop" id="planModalBackdrop" hidden>
+  <div class="modal small-modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="closePlanModal" aria-label="Close">&times;</button>
+    <h3>Add to meal plan</h3>
+    <p class="subtle" id="planModalRecipeName"></p>
+    <label class="field-label">Day</label>
+    <select id="planDaySelect"></select>
+    <label class="field-label">Meal</label>
+    <select id="planMealSelect"></select>
+    <button class="btn btn-primary" id="confirmPlanBtn">Add to plan</button>
+  </div>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="modal-backdrop" id="authModalBackdrop" hidden>
+  <div class="modal small-modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="closeAuthModal" aria-label="Close">&times;</button>
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-authtab="login">Log in</button>
+      <button class="auth-tab" data-authtab="register">Sign up</button>
+    </div>
+
+    <form id="loginForm" class="auth-form active">
+      <label class="field-label">Email</label>
+      <input type="email" id="loginEmail" required>
+      <label class="field-label">Password</label>
+      <input type="password" id="loginPassword" required>
+      <p class="form-error" id="loginError"></p>
+      <button type="submit" class="btn btn-primary full-width">Log in</button>
+    </form>
+
+    <form id="registerForm" class="auth-form">
+      <label class="field-label">Username</label>
+      <input type="text" id="registerUsername" required>
+      <label class="field-label">Email</label>
+      <input type="email" id="registerEmail" required>
+      <label class="field-label">Password</label>
+      <input type="password" id="registerPassword" required minlength="6">
+      <p class="form-error" id="registerError"></p>
+      <button type="submit" class="btn btn-primary full-width">Create account</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

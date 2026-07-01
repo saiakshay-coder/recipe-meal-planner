@@ -1,0 +1,207 @@
+[
+  {
+    "idMeal": "local-1",
+    "strMeal": "Garlic Butter Pasta",
+    "strCategory": "Pasta",
+    "strArea": "Italian",
+    "strMealThumb": "",
+    "emoji": "🍝",
+    "strInstructions": "Cook 200g spaghetti in salted boiling water until al dente. Meanwhile, melt 3 tbsp butter with 4 minced garlic cloves in a pan over medium heat until fragrant, about 2 minutes. Drain pasta, reserving a splash of pasta water. Toss pasta into the garlic butter, add the reserved water to loosen the sauce, and stir in grated parmesan and chopped parsley. Season with salt and pepper and serve immediately.",
+    "ingredients": [
+      { "ingredient": "Spaghetti", "measure": "200 g" },
+      { "ingredient": "Butter", "measure": "3 tbsp" },
+      { "ingredient": "Garlic", "measure": "4 cloves" },
+      { "ingredient": "Parmesan", "measure": "50 g" },
+      { "ingredient": "Parsley", "measure": "2 tbsp" }
+    ]
+  },
+  {
+    "idMeal": "local-2",
+    "strMeal": "Veggie Stir Fry",
+    "strCategory": "Vegetarian",
+    "strArea": "Chinese",
+    "strMealThumb": "",
+    "emoji": "🥦",
+    "strInstructions": "Heat 2 tbsp oil in a wok over high heat. Add sliced bell pepper, broccoli florets, and carrots; stir fry for 4 minutes. Add minced garlic and ginger, cook 30 seconds. Pour in 3 tbsp soy sauce and 1 tbsp sesame oil, toss to coat, and cook 2 more minutes until vegetables are crisp-tender. Serve over steamed rice.",
+    "ingredients": [
+      { "ingredient": "Broccoli", "measure": "1 head" },
+      { "ingredient": "Bell Pepper", "measure": "1" },
+      { "ingredient": "Carrot", "measure": "2" },
+      { "ingredient": "Garlic", "measure": "2 cloves" },
+      { "ingredient": "Ginger", "measure": "1 tsp" },
+      { "ingredient": "Soy Sauce", "measure": "3 tbsp" },
+      { "ingredient": "Sesame Oil", "measure": "1 tbsp" },
+      { "ingredient": "Rice", "measure": "2 cups cooked" }
+    ]
+  },
+  {
+    "idMeal": "local-3",
+    "strMeal": "Classic Omelette",
+    "strCategory": "Breakfast",
+    "strArea": "French",
+    "strMealThumb": "",
+    "emoji": "🍳",
+    "strInstructions": "Whisk 3 eggs with a pinch of salt and pepper. Melt 1 tbsp butter in a nonstick pan over medium heat. Pour in eggs and let set for 20 seconds, then gently push cooked edges toward the center. When mostly set, add grated cheese and chopped chives, fold in half, and slide onto a plate.",
+    "ingredients": [
+      { "ingredient": "Eggs", "measure": "3" },
+      { "ingredient": "Butter", "measure": "1 tbsp" },
+      { "ingredient": "Cheddar Cheese", "measure": "30 g" },
+      { "ingredient": "Chives", "measure": "1 tbsp" }
+    ]
+  },
+  {
+    "idMeal": "local-4",
+    "strMeal": "Grilled Chicken Salad",
+    "strCategory": "Salad",
+    "strArea": "American",
+    "strMealThumb": "",
+    "emoji": "🥗",
+    "strInstructions": "Season a chicken breast with salt, pepper, and paprika, then grill or pan-sear 6 minutes per side until cooked through. Rest for 5 minutes, then slice. Toss mixed greens, cherry tomatoes, and cucumber with olive oil and lemon juice. Top with sliced chicken and crumbled feta.",
+    "ingredients": [
+      { "ingredient": "Chicken Breast", "measure": "1" },
+      { "ingredient": "Mixed Greens", "measure": "2 cups" },
+      { "ingredient": "Cherry Tomatoes", "measure": "1 cup" },
+      { "ingredient": "Cucumber", "measure": "1" },
+      { "ingredient": "Feta Cheese", "measure": "40 g" },
+      { "ingredient": "Olive Oil", "measure": "2 tbsp" },
+      { "ingredient": "Lemon", "measure": "1" }
+    ]
+  },
+  {
+    "idMeal": "local-5",
+    "strMeal": "Tomato Basil Soup",
+    "strCategory": "Soup",
+    "strArea": "Italian",
+    "strMealThumb": "",
+    "emoji": "🍅",
+    "strInstructions": "Saute 1 chopped onion and 2 cloves garlic in olive oil until soft. Add 2 cans crushed tomatoes, 2 cups vegetable stock, and a handful of basil leaves. Simmer 15 minutes, then blend until smooth. Stir in a splash of cream, season with salt and pepper, and serve with crusty bread.",
+    "ingredients": [
+      { "ingredient": "Crushed Tomatoes", "measure": "2 cans" },
+      { "ingredient": "Onion", "measure": "1" },
+      { "ingredient": "Garlic", "measure": "2 cloves" },
+      { "ingredient": "Vegetable Stock", "measure": "2 cups" },
+      { "ingredient": "Basil", "measure": "1 handful" },
+      { "ingredient": "Cream", "measure": "2 tbsp" }
+    ]
+  },
+  {
+    "idMeal": "local-6",
+    "strMeal": "Beef Tacos",
+    "strCategory": "Mexican",
+    "strArea": "Mexican",
+    "strMealThumb": "",
+    "emoji": "🌮",
+    "strInstructions": "Brown 400g ground beef in a pan over medium-high heat, breaking it apart as it cooks. Add taco seasoning (cumin, paprika, chili powder, garlic powder) and a splash of water; simmer 5 minutes. Warm tortillas, fill with beef, then top with shredded lettuce, diced tomato, cheese, and sour cream.",
+    "ingredients": [
+      { "ingredient": "Ground Beef", "measure": "400 g" },
+      { "ingredient": "Taco Seasoning", "measure": "2 tbsp" },
+      { "ingredient": "Tortillas", "measure": "8" },
+      { "ingredient": "Lettuce", "measure": "1 cup shredded" },
+      { "ingredient": "Tomato", "measure": "1" },
+      { "ingredient": "Cheddar Cheese", "measure": "50 g" },
+      { "ingredient": "Sour Cream", "measure": "3 tbsp" }
+    ]
+  },
+  {
+    "idMeal": "local-7",
+    "strMeal": "Overnight Oats",
+    "strCategory": "Breakfast",
+    "strArea": "American",
+    "strMealThumb": "",
+    "emoji": "🥣",
+    "strInstructions": "Combine 1/2 cup rolled oats, 1/2 cup milk, 2 tbsp yogurt, and 1 tbsp honey in a jar. Stir well, cover, and refrigerate overnight. In the morning, top with sliced banana and a handful of berries before eating.",
+    "ingredients": [
+      { "ingredient": "Rolled Oats", "measure": "1/2 cup" },
+      { "ingredient": "Milk", "measure": "1/2 cup" },
+      { "ingredient": "Yogurt", "measure": "2 tbsp" },
+      { "ingredient": "Honey", "measure": "1 tbsp" },
+      { "ingredient": "Banana", "measure": "1" },
+      { "ingredient": "Mixed Berries", "measure": "1 handful" }
+    ]
+  },
+  {
+    "idMeal": "local-8",
+    "strMeal": "Baked Salmon with Asparagus",
+    "strCategory": "Seafood",
+    "strArea": "American",
+    "strMealThumb": "",
+    "emoji": "🐟",
+    "strInstructions": "Preheat oven to 200C (400F). Place a salmon fillet and a bunch of trimmed asparagus on a baking tray. Drizzle with olive oil, season with salt, pepper, and lemon slices. Bake 12-15 minutes until salmon flakes easily. Serve immediately.",
+    "ingredients": [
+      { "ingredient": "Salmon Fillet", "measure": "1" },
+      { "ingredient": "Asparagus", "measure": "1 bunch" },
+      { "ingredient": "Olive Oil", "measure": "2 tbsp" },
+      { "ingredient": "Lemon", "measure": "1" }
+    ]
+  },
+  {
+    "idMeal": "local-9",
+    "strMeal": "Chickpea Curry",
+    "strCategory": "Vegetarian",
+    "strArea": "Indian",
+    "strMealThumb": "",
+    "emoji": "🍛",
+    "strInstructions": "Saute 1 chopped onion, 2 cloves garlic, and 1 tbsp grated ginger in oil until golden. Stir in 2 tbsp curry powder and cook 1 minute. Add 1 can chickpeas, 1 can coconut milk, and 1 can diced tomatoes. Simmer 15 minutes until thickened. Serve over rice with cilantro.",
+    "ingredients": [
+      { "ingredient": "Chickpeas", "measure": "1 can" },
+      { "ingredient": "Coconut Milk", "measure": "1 can" },
+      { "ingredient": "Diced Tomatoes", "measure": "1 can" },
+      { "ingredient": "Onion", "measure": "1" },
+      { "ingredient": "Garlic", "measure": "2 cloves" },
+      { "ingredient": "Ginger", "measure": "1 tbsp" },
+      { "ingredient": "Curry Powder", "measure": "2 tbsp" },
+      { "ingredient": "Rice", "measure": "2 cups cooked" }
+    ]
+  },
+  {
+    "idMeal": "local-10",
+    "strMeal": "Margherita Pizza",
+    "strCategory": "Pizza",
+    "strArea": "Italian",
+    "strMealThumb": "",
+    "emoji": "🍕",
+    "strInstructions": "Preheat oven to its highest setting with a baking tray inside. Roll out pizza dough on a floured surface. Spread with tomato sauce, tear over fresh mozzarella, and drizzle with olive oil. Slide onto the hot tray and bake 8-10 minutes until the crust is golden. Top with fresh basil before serving.",
+    "ingredients": [
+      { "ingredient": "Pizza Dough", "measure": "1 ball" },
+      { "ingredient": "Tomato Sauce", "measure": "1/2 cup" },
+      { "ingredient": "Fresh Mozzarella", "measure": "150 g" },
+      { "ingredient": "Basil", "measure": "1 handful" },
+      { "ingredient": "Olive Oil", "measure": "1 tbsp" }
+    ]
+  },
+  {
+    "idMeal": "local-11",
+    "strMeal": "Lentil Soup",
+    "strCategory": "Soup",
+    "strArea": "Mediterranean",
+    "strMealThumb": "",
+    "emoji": "🥣",
+    "strInstructions": "Saute a diced onion, carrot, and celery stalk in olive oil until soft. Add 1 cup red lentils, 1 tsp cumin, and 4 cups vegetable stock. Simmer 20 minutes until lentils are tender. Blend partially for a creamy texture, season with salt, pepper, and a squeeze of lemon.",
+    "ingredients": [
+      { "ingredient": "Red Lentils", "measure": "1 cup" },
+      { "ingredient": "Onion", "measure": "1" },
+      { "ingredient": "Carrot", "measure": "1" },
+      { "ingredient": "Celery", "measure": "1 stalk" },
+      { "ingredient": "Vegetable Stock", "measure": "4 cups" },
+      { "ingredient": "Cumin", "measure": "1 tsp" },
+      { "ingredient": "Lemon", "measure": "1" }
+    ]
+  },
+  {
+    "idMeal": "local-12",
+    "strMeal": "Shrimp Fried Rice",
+    "strCategory": "Seafood",
+    "strArea": "Chinese",
+    "strMealThumb": "",
+    "emoji": "🍤",
+    "strInstructions": "Heat oil in a wok, scramble 2 eggs and set aside. Add shrimp and cook until pink, then remove. Stir fry 3 cups cold cooked rice with peas and diced carrot for 3 minutes. Return eggs and shrimp, add soy sauce, and toss everything together over high heat for 2 minutes.",
+    "ingredients": [
+      { "ingredient": "Shrimp", "measure": "250 g" },
+      { "ingredient": "Rice", "measure": "3 cups cooked" },
+      { "ingredient": "Eggs", "measure": "2" },
+      { "ingredient": "Peas", "measure": "1/2 cup" },
+      { "ingredient": "Carrot", "measure": "1" },
+      { "ingredient": "Soy Sauce", "measure": "3 tbsp" }
+    ]
+  }
+]
